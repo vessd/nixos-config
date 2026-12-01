@@ -35,8 +35,7 @@
     device = "/dev/disk/by-uuid/8932-B85D";
     fsType = "vfat";
     options = [
-      "fmask=0077"
-      "dmask=0077"
+      "umask=0077"
     ];
   };
 
