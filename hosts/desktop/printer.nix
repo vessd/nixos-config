@@ -5,6 +5,7 @@
     nssmdns4 = true;
     openFirewall = true;
   };
+  services.resolved.settings.Resolve.MulticastDNS = false;
 
   services.printing = {
     enable = true;

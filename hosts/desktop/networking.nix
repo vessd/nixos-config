@@ -2,6 +2,7 @@
   networking.hostName = "nixos";
   networking.useDHCP = false;
   networking.firewall.enable = false;
+  networking.nftables.enable = true;
 
   systemd.network.enable = true;
   systemd.network.networks."10-lan" = {
