@@ -24,6 +24,8 @@ in
     in
     {
       hostname = "nas";
+      # копировать из локального кэша, а не из cache.nixos.org
+      fastConnection = true;
       profiles.system = {
         sshUser = "root";
         path = deployPkgs.deploy-rs.lib.activate.nixos nixos;
