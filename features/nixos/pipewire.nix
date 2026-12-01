@@ -1,4 +1,3 @@
-{ pkgs, ... }:
 {
   security.rtkit.enable = true;
   services.pipewire = {
@@ -7,9 +6,4 @@
     # alsa.support32Bit = true;
     pulse.enable = true;
   };
-
-  environment.systemPackages = [
-    # https://gitlab.freedesktop.org/pipewire/wireplumber/-/issues/636
-    pkgs.pulseaudio
-  ];
 }
