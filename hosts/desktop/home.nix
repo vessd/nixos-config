@@ -37,7 +37,6 @@ in
           toggle-sink
           homebank
           quickemu
-          claude-code
           kimi-code
         ];
       };
