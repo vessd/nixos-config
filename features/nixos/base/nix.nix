@@ -8,8 +8,12 @@
 
   programs.nh = {
     enable = true;
-    clean.enable = true;
-    clean.extraArgs = "--keep-since 21d";
+    clean = {
+      enable = true;
+      dates = "daily";
+      extraArgs = "--keep-since 21d";
+    };
+
   };
 
   environment.variables = {
