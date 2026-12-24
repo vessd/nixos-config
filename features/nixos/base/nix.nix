@@ -11,9 +11,8 @@
     clean = {
       enable = true;
       dates = "daily";
-      extraArgs = "--keep-since 21d";
+      extraArgs = "--keep-since 7d --keep-one";
     };
-
   };
 
   environment.variables = {
