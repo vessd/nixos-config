@@ -1,7 +1,7 @@
 { inputs, self, ... }:
 let
-  # заимствуем lib.activate/deployChecks у flake'а deploy-rs, но сам пакет
-  # deploy-rs оставляем из nixpkgs
+  # Подменяем deploy-rs из inputs.deploy-rs на пакет из nixpkgs,
+  # чтобы не собирать его из исходников
   deployRsOverlay = final: prev: {
     deploy-rs = prev.deploy-rs // {
       inherit (prev) deploy-rs;
@@ -35,6 +35,10 @@ in
   perSystem =
     { system, ... }:
     {
-      checks = (deployPkgsFor system).deploy-rs.lib.deployChecks self.deploy;
+      # Оставляем только deploy-schema вместо двух проверок по умолчанию,
+      # deploy-activate заставляет nix flake check качать пакеты.
+      checks = {
+        inherit ((deployPkgsFor system).deploy-rs.lib.deployChecks self.deploy) deploy-schema;
+      };
     };
 }
