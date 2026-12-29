@@ -46,7 +46,5 @@
 
   services.resolved.enable = true;
 
-  networking.proxy.noProxy = "localhost,127.0.0.0/8,192.168.1.0/24";
-
   environment.etc.hosts.enable = false;
 }

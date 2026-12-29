@@ -27,5 +27,6 @@ in
     local
     unstable-picks
     llm-agents
+    inputs.jellyfin-link-web.overlays.default
   ];
 }

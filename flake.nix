@@ -34,6 +34,11 @@
     nix-flatpak.url = "github:gmodena/nix-flatpak/latest";
 
     llm-agents.url = "github:numtide/llm-agents.nix";
+    jellyfin-link-web = {
+      url = "github:vessd/jellyfin-link-web";
+      inputs.nixpkgs.follows = "nixpkgs";
+      inputs.flake-parts.follows = "flake-parts";
+    };
   };
 
   outputs =

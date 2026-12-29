@@ -319,6 +319,29 @@
         "type": "github"
       }
     },
+    "jellyfin-link-web": {
+      "inputs": {
+        "flake-parts": [
+          "flake-parts"
+        ],
+        "nixpkgs": [
+          "nixpkgs"
+        ]
+      },
+      "locked": {
+        "lastModified": 1798830799,
+        "narHash": "sha256-0/Jfx+JHuKe6BS4KpPu+6QeP+zxHRZN9Yn+2U/Hr5SA=",
+        "owner": "vessd",
+        "repo": "jellyfin-link-web",
+        "rev": "e2bdcfd2ba93684010f261d35dd69000ccb24cd0",
+        "type": "github"
+      },
+      "original": {
+        "owner": "vessd",
+        "repo": "jellyfin-link-web",
+        "type": "github"
+      }
+    },
     "lanzaboote": {
       "inputs": {
         "crane": "crane",
@@ -511,6 +534,7 @@
         "disko": "disko",
         "flake-parts": "flake-parts_2",
         "home-manager": "home-manager",
+        "jellyfin-link-web": "jellyfin-link-web",
         "lanzaboote": "lanzaboote",
         "llm-agents": "llm-agents",
         "nix-flatpak": "nix-flatpak",
