@@ -11,7 +11,6 @@
     };
   };
 
-  virtualisation.quadlet.enable = true;
   services.flatpak.enable = true;
   programs.nix-ld.enable = true;
 

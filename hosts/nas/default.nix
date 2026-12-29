@@ -14,6 +14,7 @@
       inputs.disko.nixosModules.disko
 
       self.nixosModules.base
+      self.nixosModules.quadlet
 
       ./configuration.nix
       ./disko.nix
