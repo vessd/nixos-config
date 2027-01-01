@@ -2,7 +2,6 @@
 {
   home.packages = with pkgs; [
     keepassxc
-    mpv
     qbittorrent
     telegram-desktop
 
