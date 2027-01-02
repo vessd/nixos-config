@@ -17,10 +17,7 @@ in
   services.jellyfin = {
     enable = true;
     openFirewall = true;
-    # TODO: для qsv конфиг формируется неверно
-    # фикс есть, но он не в stable
-    # https://github.com/NixOS/nixpkgs/pull/562643
-    forceEncodingConfig = false;
+    forceEncodingConfig = true;
 
     hardwareAcceleration = {
       enable = true;
@@ -31,11 +28,14 @@ in
     transcoding = {
       enableHardwareEncoding = true;
       enableIntelLowPowerEncoding = true;
+      throttleTranscoding = true;
       hardwareDecodingCodecs = {
+        av1 = true;
         h264 = true;
         hevc = true;
         hevc10bit = true;
-        av1 = true;
+        vp8 = true;
+        vp9 = true;
       };
       hardwareEncodingCodecs = {
         hevc = true;
